@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Folha de Pagamento</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="script.js">
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Header -->
+  <header class="header">
+    <h1>Folha de Pagamento</h1>
+    <button class="btn-primary">+ Nova Folha</button>
+  </header>
+
+  <!-- Cadastro -->
+  <section class="form-section">
+    <h2>Cadastro da Folha</h2>
+
+    <form class="form">
+
+      <div class="input-group">
+        <label>Funcionário</label>
+        <input type="text" placeholder="Nome do funcionário">
+      </div>
+
+      <div class="input-group">
+        <label>Mês</label>
+        <input type="text" placeholder="Ex: Março">
+      </div>
+
+      <div class="input-group">
+        <label>Ano</label>
+        <input type="number" placeholder="2026">
+      </div>
+
+      <div class="input-group">
+        <label>Salário Base</label>
+        <input type="number" placeholder="R$ 0,00">
+      </div>
+
+      <button class="btn-primary">Salvar</button>
+
+    </form>
+  </section>
+
+  <!-- Proventos e Descontos -->
+  <section class="details-section">
+
+    <div class="box">
+      <h3>Proventos</h3>
+      <ul>
+        <li>Salário: R$ 2.500</li>
+        <li>Bônus: R$ 300</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h3>Descontos</h3>
+      <ul>
+        <li>INSS: R$ 250</li>
+        <li>Faltas: R$ 100</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <!-- Resultado -->
+  <section class="result-section">
+    <h2>Resumo</h2>
+
+    <div class="result-grid">
+      <div>Total Proventos: <strong>R$ 2.800</strong></div>
+      <div>Total Descontos: <strong>R$ 350</strong></div>
+      <div class="liquido">Salário Líquido: <strong>R$ 2.450</strong></div>
+    </div>
+  </section>
+
+  <!-- Tabela -->
+  <section class="table-section">
+    <h2>Folhas Geradas</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Funcionário</th>
+          <th>Mês</th>
+          <th>Salário Base</th>
+          <th>Líquido</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>João Silva</td>
+          <td>Março/2026</td>
+          <td>R$ 2.500</td>
+          <td>R$ 2.450</td>
+          <td>✏️ 🗑️</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</div>
+
+</body>
+</html>

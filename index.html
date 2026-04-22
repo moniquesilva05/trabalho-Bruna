@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Clientes e Fornecedores</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="script.js">
+  <link rel="stylesheet" href="style2.css">
+  <link rel="stylesheet" href="index2.html">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Gestão Ledger</h2>
+    <nav>
+      <ul>
+        <li class="active">Clientes</li>
+        <li>Fornecedores</li>
+        <li>Estoque</li>
+        <li>Financeiro</li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Conteúdo -->
+  <main class="content">
+
+    <!-- Header -->
+    <header class="header">
+      <h1>Clientes e Fornecedores</h1>
+      <div class="actions">
+        <button class="btn-secondary">Exportar PDF</button>
+        <button class="btn-primary">+ Novo Registro</button>
+      </div>
+    </header>
+
+    <!-- Cadastro -->
+    <section class="form-section">
+      <h2>Cadastro</h2>
+
+      <form class="form">
+        <div class="input-group">
+          <label>Tipo</label>
+          <select>
+            <option>Cliente</option>
+            <option>Fornecedor</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Nome</label>
+          <input type="text" placeholder="João da Silva">
+        </div>
+
+        <div class="input-group">
+          <label>Contato</label>
+          <input type="text" placeholder="(11) 99999-9999">
+        </div>
+
+        <div class="input-group">
+          <label>Cidade</label>
+          <input type="text" placeholder="São Paulo">
+        </div>
+
+        <button class="btn-primary">Adicionar</button>
+      </form>
+    </section>
+
+    <!-- Tabela -->
+    <section class="table-section">
+      <h2>Listagem Geral</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tipo</th>
+            <th>Nome</th>
+            <th>Contato</th>
+            <th>Cidade</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td><span class="badge-cliente">Cliente</span></td>
+            <td>Artur Engenharia</td>
+            <td>contato@email.com</td>
+            <td>Curitiba</td>
+            <td>✏️ 🗑️</td>
+          </tr>
+
+          <tr>
+            <td><span class="badge-fornecedor">Fornecedor</span></td>
+            <td>Cimento e Ferro S.A</td>
+            <td>(11) 4002-8922</td>
+            <td>São Paulo</td>
+            <td>✏️ 🗑️</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>
